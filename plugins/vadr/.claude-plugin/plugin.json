@@ -1,0 +1,19 @@
+{
+  "name": "vadr",
+  "version": "1.0.0",
+  "description": "A documentation system for Claude Code: ADRs with a checked lifecycle, current specs and plans, standards, PRD/RFC/ADR templates, and skills to set it up in a new repository or adopt it in an existing one.",
+  "author": {
+    "name": "Vineet Likhitkar",
+    "url": "https://github.com/iamv1n"
+  },
+  "keywords": [
+    "adr",
+    "architecture-decision-records",
+    "documentation",
+    "specs",
+    "standards"
+  ],
+  "homepage": "https://github.com/iamv1n/vadr",
+  "repository": "https://github.com/iamv1n/vadr",
+  "license": "MIT"
+}

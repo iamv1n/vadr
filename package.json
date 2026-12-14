@@ -1,0 +1,13 @@
+{
+  "name": "vadr",
+  "private": true,
+  "description": "vadr: an ADR and documentation plugin for Claude Code (marketplace: iamv1n)",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test plugins/*/tests/*.test.mjs",
+    "validate": "claude plugin validate plugins/vadr && claude plugin validate ."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "iamv1n",
+  "owner": {
+    "name": "Vineet Likhitkar",
+    "url": "https://github.com/iamv1n"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by Vineet Likhitkar."
+  },
+  "plugins": [
+    {
+      "name": "vadr",
+      "source": "./plugins/vadr",
+      "description": "ADRs with a checked lifecycle, current specs and plans, standards and templates; set up in new repositories or adopted in existing ones."
+    }
+  ]
+}
